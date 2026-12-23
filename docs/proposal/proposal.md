@@ -2,9 +2,9 @@
 
 - **Team:** Team 8
 - **App name:** Khmer Word Spotting
-- **Team repository URL:** https://github.com/Xieryy/Khmer-word-spotting
+- **Team repository URL:** https://github.com/the-zenith-org/Cloud-Computing-Project
 - **Report written by:** Im Chheangngim, La Vireak, Loeng Pheaktra, Chi Sav Moeng
-- **Date:** 22 December 2026
+- **Date:** 23 December 2026
 
 ## 1. The problem and the users
 

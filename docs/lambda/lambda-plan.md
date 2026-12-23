@@ -2,7 +2,7 @@
 
 - **Team:** Team 8
 - **Project name:** Khmer Word Spotting
-- **Team repository URL:** https://github.com/Xieryy/Khmer-word-spotting
+- **Team repository URL:** https://github.com/the-zenith-org/Cloud-Computing-Project
 - **Lab session date:** 2026-12-18
 - **Members present:** La Vireak | Loeng Pheaktra | Chi Sav Moeng
 - **Report written by:** IM Chheangngim
